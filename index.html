@@ -232,6 +232,12 @@ footer img,header img{filter:drop-shadow(0 0 8px rgba(57,255,46,.55))}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .abertura .foto,.chamada img{transform:none}
 }
+.ficha{margin:26px 0;border-top:1px solid var(--linha)}
+.ficha div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--linha)}
+.ficha dt{color:var(--verde)}
+.ficha dd{color:#fff;text-align:right}
+.contorno{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 18px;border:1px solid var(--verde);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;box-shadow:0 0 18px rgba(57,255,46,.3)}
+.contorno svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--verde);stroke-width:2;stroke-linecap:round}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -363,7 +369,13 @@ footer img,header img{filter:drop-shadow(0 0 8px rgba(57,255,46,.55))}
       <h2>Quem vai te acompanhar</h2>
       <p>Meu nome é <strong>João Paulo</strong>, sou profissional de Educação Física e ajudo pessoas a melhorarem saúde, condicionamento físico e qualidade de vida com um treinamento inteligente e bem orientado.</p>
       <p class="frase">Resultado não vem de fórmula mágica. Vem de método, consistência e um treino adequado para cada pessoa.</p>
-      <p>Trabalho com treino voltado para saúde, estética e performance.</p>
+      <p>Trabalho com hipertrofia, emagrecimento e performance, em assessoria on-line e treinamento personalizado.</p>
+      <dl class="ficha">
+        <div><dt>Coach</dt><dd><a href="https://www.instagram.com/tribus_ct/" target="_blank" rel="noopener">@tribus_ct</a></dd></div>
+        <div><dt>Certificação</dt><dd>Weightlifting LLR, nível 1</dd></div>
+        <div><dt>Modalidades</dt><dd>Musculação, CrossFit e LPO</dd></div>
+      </dl>
+      <a class="contorno" href="https://www.instagram.com/joaoedfisica/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Ver @joaoedfisica no Instagram</a>
     </div>
   </div>
 </section>
